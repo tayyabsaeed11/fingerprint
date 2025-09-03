@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+
+# Virtual Environment
+venv/
+env/
+*.env
+
+# Django Migrations (you can ignore initial migrations if you want)
+**/migrations/
+!**/migrations/__init__.py
+
+# VS Code
+.vscode/
+
